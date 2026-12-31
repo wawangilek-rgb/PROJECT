@@ -1,0 +1,212 @@
+# Akira Impact
+Cerita, peta, bangunan, logo, ikon, menu, efek, baju, dan senjata dibuat khusus untuk permainan ini.
+Permainan lain hanya acuan gaya. Tidak ada berkas dari permainan lain di sini.
+# Karakter dan gerakan
+VRoid Studio CC0 Models, CC0, https://opengameart.org/content/vroid-studio-cc0-models
+VRM samples oleh madjin, CC0, https://github.com/madjin/vrm-samples
+Universal Animation Library 1 dan 2 oleh Quaternius, CC0, https://quaternius.com
+# Alam
+Stylized Nature MegaKit oleh Quaternius, CC0, https://quaternius.com
+# Hewan
+Model hewan oleh Quaternius, CC0, https://quaternius.com
+fur-loop oleh offbyone1, CC0, https://github.com/offbyone1/fur-loop
+# Monster dan bos
+cc0-monsters oleh Grab3D, CC0, https://github.com/Grab3D/cc0-monsters
+Naga, wyvern, hidra, kraken, mammoth, taring, dan golem pada paket itu dibuat pembuatnya dengan bantuan alat AI Meshy.
+# Huruf
+M PLUS Rounded 1c, Shippori Mincho, dan Noto Sans SC, SIL Open Font License 1.1, https://openfontlicense.org
+# Mesin permainan
+Godot Engine, lisensi MIT, https://godotengine.org/license
+Copyright (c) 2014-present Godot Engine contributors. Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+# Suara dan musik, CC BY
+Semua suara dipotong dan disamakan volumenya; sebagian diubah nadanya. Lisensi: https://creativecommons.org/licenses/by/3.0/ dan https://creativecommons.org/licenses/by/4.0/
+"31arrow shot.wav" oleh gezortenplotz, CC BY 3.0, https://freesound.org/s/20131/
+"ArrowHit02.mp3" oleh Yap_Audio_Production, CC BY 3.0, https://freesound.org/s/218463/
+"ArrowHit03.mp3" oleh Yap_Audio_Production, CC BY 3.0, https://freesound.org/s/218462/
+"Arrow_woosh__twang_01.wav" oleh strangely_gnarled, CC BY 3.0, https://freesound.org/s/72208/
+"Asian Duet" oleh elerya, CC BY 3.0, https://opengameart.org/content/asian-duet
+"Asian String Suite" oleh BossLevelVGM, CC BY 3.0, https://opengameart.org/content/asian-string-suite
+"Cold howling wind" oleh alanmckinney, CC BY 3.0, https://freesound.org/s/145230/
+"Colossal Boss Battle Theme" oleh Matthew Pablo, CC BY 3.0, https://opengameart.org/content/colossal-boss-battle-theme
+"Crow Call, Single, A.wav" oleh InspectorJ, CC BY 3.0, https://freesound.org/s/418262/
+"Crow.wav" oleh ernijsyoyo, CC BY 3.0, https://freesound.org/s/417714/
+"Dragon Growl 03 (Close)" oleh Slaking_97, CC BY 3.0, https://freesound.org/s/334474/
+"Dragon_Growl_00.wav" oleh LittleRobotSoundFactory, CC BY 3.0, https://freesound.org/s/270386/
+"Dragon_Growl_01.wav" oleh LittleRobotSoundFactory, CC BY 3.0, https://freesound.org/s/270385/
+"Dream Raid (Cinematic Action Soundtrack)" oleh Matthew Pablo, CC BY 3.0, https://opengameart.org/content/dream-raid-cinematic-action-soundtrack
+"Elephant-Grognement.aif" oleh roubignolle, CC BY 3.0, https://freesound.org/s/35142/
+"FootstepHardwood03.wav" oleh kingof_thelab, CC BY 3.0, https://freesound.org/s/340206/
+"Footsteps_Water_Light_001.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204014/
+"Footsteps_Water_Light_002.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204013/
+"Footsteps_Water_Light_003_9624.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204018/
+"Footsteps_Water_Light_004.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204017/
+"Footsteps_Water_Light_005.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204032/
+"Footsteps_Water_Light_006.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204033/
+"Footsteps_Water_Light_007.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204034/
+"Footsteps_Water_Light_008.wav" oleh duckduckpony, CC BY 3.0, https://freesound.org/s/204035/
+"Goat 1 (C).wav" oleh confusion_music, CC BY 3.0, https://freesound.org/s/103410/
+"Goat 2 (D).wav" oleh confusion_music, CC BY 3.0, https://freesound.org/s/103411/
+"Goat 3 (C).wav" oleh confusion_music, CC BY 3.0, https://freesound.org/s/103412/
+"Goat 4 (C).wav" oleh confusion_music, CC BY 3.0, https://freesound.org/s/103413/
+"Goat 5 (C).wav" oleh confusion_music, CC BY 3.0, https://freesound.org/s/103414/
+"Kawarayu" oleh Yubatake, CC BY 4.0, https://opengameart.org/content/kawarayu
+"Liyan" oleh elerya, CC BY 3.0, https://opengameart.org/content/liyan
+"Low Rumble.wav" oleh CGEffex, CC BY 3.0, https://freesound.org/s/127976/
+"NYC Rain 4 D- thunder rumble.wav" oleh bmlake, CC BY 3.0, https://freesound.org/s/251629/
+"Pig 2 (B).wav" oleh confusion_music, CC BY 3.0, https://freesound.org/s/103416/
+"Pig 6 (A).wav" oleh confusion_music, CC BY 3.0, https://freesound.org/s/103420/
+"RPG - Misty Mountains" oleh Hitctrl, CC BY 3.0, https://opengameart.org/content/rpg-misty-mountains
+"Raven Call.wav" oleh filmmt, CC BY 3.0, https://freesound.org/s/219599/
+"Roaring male Deer in Mating season" oleh jorickhoofd, CC BY 3.0, https://freesound.org/s/169540/
+"SNAKE.flac" oleh qubodup, CC BY 3.0, https://freesound.org/s/182789/
+"Soliloquy" oleh Matthew Pablo, CC BY 3.0, https://opengameart.org/content/soliloquy
+"Swinging staff whoosh (strong) 01.wav" oleh Nightflame, CC BY 3.0, https://freesound.org/s/422506/
+"Swinging staff whoosh (strong) 04.wav" oleh Nightflame, CC BY 3.0, https://freesound.org/s/422513/
+"Swinging staff whoosh (strong) 10.wav" oleh Nightflame, CC BY 3.0, https://freesound.org/s/422512/
+"Taiko drums (seamless loop)" oleh congusbongus, CC BY 3.0, https://opengameart.org/content/taiko-drums-seamless-loop
+"The Fall of Arcana (Epic Game Theme Music)" oleh Matthew Pablo, CC BY 3.0, https://opengameart.org/content/the-fall-of-arcana-epic-game-theme-music
+"Thunder clap 01" oleh Marth8880, CC BY 3.0, https://freesound.org/s/199946/
+"Thunder clap 03" oleh Marth8880, CC BY 3.0, https://freesound.org/s/199943/
+"Thunder, Very Close, No Rain, A.wav" oleh InspectorJ, CC BY 3.0, https://freesound.org/s/320050/
+"Thunder, Very Close, No Rain, B.wav" oleh InspectorJ, CC BY 3.0, https://freesound.org/s/320049/
+"Thunder, Very Close, No Rain, C.wav" oleh InspectorJ, CC BY 3.0, https://freesound.org/s/321654/
+"Ukkonen, salama / Thunder, a strong lightning strike, boom, rumble, thunderstorm, edit" oleh YleArkisto, CC BY 3.0, https://freesound.org/s/347816/
+"Winds Of Stories" oleh HorrorPen, CC BY 3.0, https://opengameart.org/content/winds-of-stories
+"Woodland Fantasy" oleh Matthew Pablo, CC BY 3.0, https://opengameart.org/content/woodland-fantasy
+"crow.wav" oleh inchadney, CC BY 3.0, https://freesound.org/s/136381/
+"early rain" oleh Pyoescd-Association, CC BY 4.0, https://opengameart.org/content/early-rain
+"goat bleat 01.wav" oleh klankbeeld, CC BY 3.0, https://freesound.org/s/343025/
+"lizardgargle.wav" oleh -sihiL, CC BY 3.0, https://freesound.org/s/213842/
+"waves close coast small 004.wav" oleh klankbeeld, CC BY 3.0, https://freesound.org/s/395032/
+"wolf-growl.wav" oleh newagesoup, CC BY 3.0, https://freesound.org/s/338674/
+Klip Freesound diambil lewat FSD50K (Fonseca dkk., CC BY 4.0), https://zenodo.org/records/4060432
+# Suara percakapan
+Rekaman sukarelawan manusia dari Mozilla Common Voice 17.0, lisensi CC0 1.0 (domain publik), https://commonvoice.mozilla.org/ . Berkas diambil dari salinan publik di https://huggingface.co/datasets/fsicoli/common_voice_17_0 .
+Suara Cina memakai rekaman Mandarin Taiwan (zh-TW); teks di game ditulis dengan aksara sederhana.
+Rekaman dipotong, dibersihkan dari desis, disamakan volumenya, dan diubah nadanya. Teks baris bersuara sama persis dengan yang diucapkan.
+Aturan proyek Common Voice: jangan mencoba mencari tahu siapa pembicaranya. Penyebutan sumber tidak wajib, tetapi disarankan: "Suara NPC: sukarelawan Mozilla Common Voice".
+# Suara dan musik, CC0
+"100 CC0 SFX #2" oleh rubberduck, CC0 1.0, https://opengameart.org/content/100-cc0-sfx-2
+"12 Coin Sound Effects" oleh StarNinjas, CC0 1.0, https://opengameart.org/content/12-coin-sound-effects
+"15 vocal male strain/hurt/pain/jump sounds" oleh qubodup, CC0 1.0, https://opengameart.org/content/15-vocal-male-strainhurtpainjump-sounds
+"16 Monster Growls" oleh StarNinjas, CC0 1.0, https://opengameart.org/content/16-monster-growls
+"20 Sword Sound Effects (Attacks and Clashes)" oleh StarNinjas, CC0 1.0, https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+"2016-10-06 Thunder Crack.wav" oleh kingsrow, CC0 1.0, https://freesound.org/s/361772/
+"37 hits/punches" oleh qubodup, CC0 1.0, https://opengameart.org/content/37-hitspunches
+"40 CC0 water / splash / slime SFX" oleh rubberduck, CC0 1.0, https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+"42 Snow and Gravel Footsteps" oleh qubodup, CC0 1.0, https://opengameart.org/content/42-snow-and-gravel-footsteps
+"50 RPG sound effects" oleh Kenney, CC0 1.0, https://opengameart.org/content/50-rpg-sound-effects
+"75 CC0 breaking / falling / hit sfx" oleh rubberduck, CC0 1.0, https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+"80 CC0 RPG SFX" oleh rubberduck, CC0 1.0, https://opengameart.org/content/80-cc0-rpg-sfx
+"80 CC0 creature SFX" oleh rubberduck, CC0 1.0, https://opengameart.org/content/80-cc0-creature-sfx
+"80 CC0 creture SFX #2" oleh rubberduck, CC0 1.0, https://opengameart.org/content/80-cc0-creture-sfx-2
+"Ambient Bird Sounds" oleh isaiah658, CC0 1.0, https://opengameart.org/content/ambient-bird-sounds
+"Anvil - Lokomo 125 kg - Hammer on 3mm steel 1 time" oleh ldezem, CC0 1.0, https://freesound.org/s/386111/
+"Anvil - Lokomo A 100 kg - Repeat 16 hot hits" oleh ldezem, CC0 1.0, https://freesound.org/s/386127/
+"Arrow  Loose.wav" oleh saturdaysoundguy, CC0 1.0, https://freesound.org/s/394185/
+"Arrow Loose and Flyby" oleh saturdaysoundguy, CC0 1.0, https://freesound.org/s/394180/
+"Baby goat bleating" oleh jsbarrett, CC0 1.0, https://freesound.org/s/200333/
+"Bat Screeches" oleh AntumDeluge, CC0 1.0, https://opengameart.org/content/bat-screeches
+"Battle Sound Effects" oleh Ogrebane, CC0 1.0, https://opengameart.org/content/battle-sound-effects
+"Battle Theme A" oleh cynicmusic, CC0 1.0, https://opengameart.org/content/battle-theme-a
+"Big scary troll sounds" oleh Darsycho, CC0 1.0, https://opengameart.org/content/big-scary-troll-sounds
+"Chicken - Buck - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233093/
+"Chicken - Buck 4 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233095/
+"Chicken chatter" oleh jsbarrett, CC0 1.0, https://freesound.org/s/200330/
+"Chimey UI Sounds" oleh MouseBYTE, CC0 1.0, https://opengameart.org/content/chimey-ui-sounds
+"Cow - Moan 2 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233146/
+"Cow - Moo 1 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233130/
+"Cow - Moo 2 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233129/
+"Cow - Moo 3 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233128/
+"Cow - Moo 4 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233127/
+"Cow - Moo 6 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233133/
+"Creek 01 (loop).MP3" oleh VKProduktion, CC0 1.0, https://freesound.org/s/215709/
+"CricketFallEveningNov2011.wav" oleh kvgarlic, CC0 1.0, https://freesound.org/s/134772/
+"Crickets Ambient Noise - loopable" oleh Wolfgang_, CC0 1.0, https://opengameart.org/content/crickets-ambient-noise-loopable
+"Cure Magic" oleh Someoneman, CC0 1.0, https://opengameart.org/content/cure-magic
+"Determination - Anime Style Music" oleh HydroGene, CC0 1.0, https://opengameart.org/content/determination-anime-style-music
+"Determined Pursuit (epic orchestra loop)" oleh Emma_MA, CC0 1.0, https://opengameart.org/content/determined-pursuit-epic-orchestra-loop
+"Dino Hiss Dragon Roar" oleh syrvive, CC0 1.0, https://freesound.org/s/320345/
+"Distant Thunder isolated.wav" oleh dr19, CC0 1.0, https://freesound.org/s/414064/
+"Dog Snarl Grunt Grumble" oleh qubodup, CC0 1.0, https://opengameart.org/content/dog-snarl-grunt-grumble
+"Dragon Breathing Fire" oleh Spennnyyy, CC0 1.0, https://freesound.org/s/323496/
+"Dragon Flap" oleh VishwaJai, CC0 1.0, https://opengameart.org/content/dragon-flap-0
+"Earth Element Magic Spell" oleh qubodup, CC0 1.0, https://opengameart.org/content/earth-element-magic-spell
+"Fantasy: Rising Moon" oleh RandomMind, CC0 1.0, https://opengameart.org/content/fantasy-rising-moon
+"Fantozzi's Footsteps (Grass/Sand & Stone)" oleh qubodup, CC0 1.0, https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+"Female Hurt Grunts & Groans" oleh Nocturnal_Vanguard, CC0 1.0, https://opengameart.org/content/female-hurt-grunts-groans
+"Female RPG Voice Starter Pack" oleh cicifyre, CC0 1.0, https://opengameart.org/content/female-rpg-voice-starter-pack
+"Female Warrior Cheer" oleh SkyRae, CC0 1.0, https://opengameart.org/content/female-warrior-cheer
+"Fire Staff Sound Effects" oleh LEGIT Audio, CC0 1.0, https://opengameart.org/content/fire-staff-sound-effects
+"Fireplace Sound loop" oleh PagDev, CC0 1.0, https://opengameart.org/content/fireplace-sound-loop
+"Footsteps_Forest_2.wav" oleh KieranKeegan, CC0 1.0, https://freesound.org/s/422739/
+"Footsteps_Forest_4.wav" oleh KieranKeegan, CC0 1.0, https://freesound.org/s/422745/
+"Forest Birds singing" oleh Maxyspb, CC0 1.0, https://freesound.org/s/427085/
+"Gate-Heavy-OpenClose-WAV.wav" oleh Omnisis, CC0 1.0, https://freesound.org/s/336888/
+"Gem collect SFX" oleh Bobjt, CC0 1.0, https://opengameart.org/content/gem-collect-sfx
+"Goblins Sound Pack" oleh artisticdude, CC0 1.0, https://opengameart.org/content/goblins-sound-pack
+"Hiss.flac" oleh qubodup, CC0 1.0, https://freesound.org/s/160350/
+"Hot Springs Town" oleh Kistol, CC0 1.0, https://opengameart.org/content/hot-springs-town
+"Howling wolves" oleh Kingcornz, CC0 1.0, https://freesound.org/s/378334/
+"Hurt / Death sound effect for character" oleh Badre-Eddine, CC0 1.0, https://opengameart.org/content/hurt-death-sound-effect-for-character
+"Ice breaking/shattering" oleh IgnasD, CC0 1.0, https://opengameart.org/content/ice-breakingshattering
+"Ice spells" oleh bart, CC0 1.0, https://opengameart.org/content/ice-spells
+"Interface Sounds" oleh Kenney, CC0 1.0, https://opengameart.org/content/interface-sounds
+"JRPG Pack 1 Exploration" oleh SubspaceAudio, CC0 1.0, https://opengameart.org/content/jrpg-pack-1-exploration
+"JRPG Pack 2 Towns" oleh SubspaceAudio, CC0 1.0, https://opengameart.org/content/jrpg-pack-2-towns
+"JRPG Pack 4 Calm" oleh SubspaceAudio, CC0 1.0, https://opengameart.org/content/jrpg-pack-4-calm
+"JRPG Piano" oleh Joth, CC0 1.0, https://opengameart.org/content/jrpg-piano
+"Landing_Forest_1.wav" oleh KieranKeegan, CC0 1.0, https://freesound.org/s/422751/
+"Lid of chest hitting_northern87" oleh northern87, CC0 1.0, https://freesound.org/s/369988/
+"Magic Spell SFX" oleh JaggedStone, CC0 1.0, https://opengameart.org/content/magic-spell-sfx
+"Male Grunt/Yelling sounds" oleh HaelDB, CC0 1.0, https://opengameart.org/content/male-gruntyelling-sounds
+"Monster Sound Effects Pack" oleh Ogrebane, CC0 1.0, https://opengameart.org/content/monster-sound-effects-pack
+"Monster Sound Pack, Volume 1" oleh Ogrebane, CC0 1.0, https://opengameart.org/content/monster-sound-pack-volume-1
+"Moving Boulder" oleh themightyglider, CC0 1.0, https://opengameart.org/content/moving-boulder
+"Pig - Grunt 3 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233171/
+"Pig - Multiple Squeals 1 (2 pigs) - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233178/
+"Pig - Scream 1 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233155/
+"Pig - Snort 1 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233147/
+"Pig - Snort 5 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233162/
+"RIVER (ENGLAND)" oleh SamuelGremaud, CC0 1.0, https://freesound.org/s/411843/
+"RIVER" oleh SamuelGremaud, CC0 1.0, https://freesound.org/s/411844/
+"Rain (loopable)" oleh Ylmir, CC0 1.0, https://opengameart.org/content/rain-loopable
+"Rain + Long Thunder" oleh WuxiaScrub, CC0 1.0, https://opengameart.org/content/rain-long-thunder
+"Raven 2.mp3" oleh Bidone, CC0 1.0, https://freesound.org/s/67356/
+"Rhinoceros Trumpeting Angry" oleh benjaminharveydesign, CC0 1.0, https://freesound.org/s/350424/
+"Rhinoceros Trumpeting Expressive" oleh benjaminharveydesign, CC0 1.0, https://freesound.org/s/350415/
+"Rooster - Crow 2 - 96kHz.wav" oleh JarredGibb, CC0 1.0, https://freesound.org/s/233160/
+"Rooster - single cry.wav" oleh luckylittleraven, CC0 1.0, https://freesound.org/s/268018/
+"Sea-waves medium 02-090714.wav" oleh ra_gun, CC0 1.0, https://freesound.org/s/77468/
+"Spell sounds" oleh HaelDB, CC0 1.0, https://opengameart.org/content/spell-sounds
+"Spring Birds Forest 04 Amp.wav" oleh ANARKYA, CC0 1.0, https://freesound.org/s/391277/
+"Swishes Sound Pack" oleh artisticdude, CC0 1.0, https://opengameart.org/content/swishes-sound-pack
+"Teleport Spell" oleh Ogrebane, CC0 1.0, https://opengameart.org/content/teleport-spell
+"Teleport" oleh diligentcircle, CC0 1.0, https://opengameart.org/content/teleport
+"Thunder Clap And Rumble" oleh Kinoton, CC0 1.0, https://freesound.org/s/397952/
+"Thunderclap on the mountain of the High Atlas in Morocco" oleh felix.blume, CC0 1.0, https://freesound.org/s/155147/
+"Victory Theme for RPG" oleh cynicmusic, CC0 1.0, https://opengameart.org/content/victory-theme-for-rpg
+"Voice Clip Pack - Male Adventurer RPG" oleh wolfwoot, CC0 1.0, https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg
+"Walking_Grass.wav" oleh jorgepotter, CC0 1.0, https://freesound.org/s/335176/
+"Wolf Monster Sound" oleh CaveboyTup, CC0 1.0, https://opengameart.org/content/wolf-monster-sound
+"Wolf howl" oleh NaturesTemper, CC0 1.0, https://freesound.org/s/398430/
+"Zombies Sound Pack" oleh artisticdude, CC0 1.0, https://opengameart.org/content/zombies-sound-pack
+"chicken-clucking-shortened.mp3" oleh sampa.sp.br, CC0 1.0, https://freesound.org/s/155145/
+"dragonroar.wav" oleh juryduty, CC0 1.0, https://freesound.org/s/185069/
+"elk.2.wav" oleh lwdickens, CC0 1.0, https://freesound.org/s/263488/
+"elk.3.wav" oleh lwdickens, CC0 1.0, https://freesound.org/s/263487/
+"footstepswetgrass.WAV" oleh stomachache, CC0 1.0, https://freesound.org/s/48248/
+"grunts of male death and pain" oleh thebardofblasphemy, CC0 1.0, https://opengameart.org/content/grunts-male-death-and-pain
+"hiss.wav" oleh Reitanna, CC0 1.0, https://freesound.org/s/241562/
+"lightning strike.wav" oleh parnellij, CC0 1.0, https://freesound.org/s/74892/
+"open chest SFX" oleh Oiboo, CC0 1.0, https://opengameart.org/content/open-chest-sfx
+"people talking at street market" oleh andrebola, CC0 1.0, https://freesound.org/s/346960/
+"singing bowl - single strike 3" oleh s-light, CC0 1.0, https://freesound.org/s/415138/
+"singing bowl - single strike 5" oleh s-light, CC0 1.0, https://freesound.org/s/415136/
+"singing bowl strike sound" oleh inoshirodesign, CC0 1.0, https://freesound.org/s/271370/
+"thunder - thunder roll 01.wav" oleh Anthousai, CC0 1.0, https://freesound.org/s/399327/
+"thunder - thunder roll 02.wav" oleh Anthousai, CC0 1.0, https://freesound.org/s/399326/
+"thunderclap_unprocessed.flac" oleh Theon144, CC0 1.0, https://freesound.org/s/195738/
+"wind1" oleh Luke.RUSTLTD, CC0 1.0, https://opengameart.org/content/wind1
+"windchimes1.wav" oleh swordofkings128, CC0 1.0, https://freesound.org/s/423492/
+"wolf1.wav" oleh genel, CC0 1.0, https://freesound.org/s/399184/

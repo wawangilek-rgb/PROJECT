@@ -1,5 +1,84 @@
 {
+ "versi": "2.1.0",
+ "apk_min": 3,
+ "apk": {
+  "kode": 3,
+  "nama": "2.1.0",
+  "berkas": "Akira-Impact-2.1.0.apk",
+  "ukuran": 71617827,
+  "sha256": "b145fb87049130fae7db4530e22c532fb2f6810a3388d02c19a034dc052c0344"
+ },
  "paket": [
+  {
+   "id": "dunia",
+   "nama": "Dunia Aokitsuki",
+   "ket": "Hutan, desa, bangunan, medan, dan tekstur dunia.",
+   "berkas": "dunia.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 91535896,
+   "sha256": "00ef3695274fa1ffc9db8bfeea0ee8ac942f0b92e9a2d22d323c2c0d84e96f60"
+  },
+  {
+   "id": "karakter1",
+   "nama": "Karakter 1",
+   "ket": "Model, tekstur, senjata, dan gerakan tokoh.",
+   "berkas": "karakter1.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 94305388,
+   "sha256": "f01b954cb12d322601f00e71df9ec6e9ede2207c57c1207c7e55dd3d59b4a846"
+  },
+  {
+   "id": "karakter2",
+   "nama": "Karakter 2",
+   "ket": "Model, tekstur, senjata, dan gerakan tokoh.",
+   "berkas": "karakter2.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 98567756,
+   "sha256": "75ab876ffc44dc55831342c35e6c74484a492a9ab2bf0c5cfa6590f177a5b0e1"
+  },
+  {
+   "id": "karakter3",
+   "nama": "Karakter 3",
+   "ket": "Model, tekstur, senjata, dan gerakan tokoh.",
+   "berkas": "karakter3.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 20979308,
+   "sha256": "31428c8a428d27ad1c35ccec6c4cdf9e9a35557a01dc6be22478856e0e4a4f7b"
+  },
+  {
+   "id": "makhluk1",
+   "nama": "Makhluk 1",
+   "ket": "Monster, bos, dan hewan.",
+   "berkas": "makhluk1.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 95772376,
+   "sha256": "6145fae2436f11ec45d4e774bdd613a0afbddbc5c3752041f5826d40373e94be"
+  },
+  {
+   "id": "makhluk2",
+   "nama": "Makhluk 2",
+   "ket": "Monster, bos, dan hewan.",
+   "berkas": "makhluk2.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 7693052,
+   "sha256": "624e489119f1ca343774a4e0c3de027d93cb118add02c3c7273c76f05dad8691"
+  },
+  {
+   "id": "suara",
+   "nama": "Suara dan musik",
+   "ket": "Musik, efek, dan suara tokoh.",
+   "berkas": "suara.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 78935432,
+   "sha256": "55d9f6095fdffa43965de07c37ecfa5f4ef6aeb361546eb920cbcc6197d1f467"
+  },
   {
    "id": "suara_ja",
    "nama": "Suara warga: Jepang",
@@ -7,6 +86,7 @@
    "berkas": "suara_ja.zip",
    "jenis": "suara",
    "bahasa": "ja",
+   "wajib": false,
    "ukuran": 1205171,
    "sha256": "14232bcd1cb89acb5538ccdb1220135d0dd588e635fd4eec5dbcf9aeb382a733"
   },
@@ -17,6 +97,7 @@
    "berkas": "suara_zh.zip",
    "jenis": "suara",
    "bahasa": "zh",
+   "wajib": false,
    "ukuran": 1240272,
    "sha256": "eb60031ee54e2368f50e3ea34b1c30000879a5b0346be59f3a8127ef6ddac264"
   }
