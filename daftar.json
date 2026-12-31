@@ -1,0 +1,24 @@
+{
+ "paket": [
+  {
+   "id": "suara_ja",
+   "nama": "Suara warga: Jepang",
+   "ket": "Rekaman suara manusia untuk percakapan warga dalam bahasa Jepang.",
+   "berkas": "suara_ja.zip",
+   "jenis": "suara",
+   "bahasa": "ja",
+   "ukuran": 1205171,
+   "sha256": "14232bcd1cb89acb5538ccdb1220135d0dd588e635fd4eec5dbcf9aeb382a733"
+  },
+  {
+   "id": "suara_zh",
+   "nama": "Suara warga: Mandarin",
+   "ket": "Rekaman suara manusia untuk percakapan warga dalam bahasa Mandarin.",
+   "berkas": "suara_zh.zip",
+   "jenis": "suara",
+   "bahasa": "zh",
+   "ukuran": 1240272,
+   "sha256": "eb60031ee54e2368f50e3ea34b1c30000879a5b0346be59f3a8127ef6ddac264"
+  }
+ ]
+}
