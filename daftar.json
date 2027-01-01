@@ -1,23 +1,33 @@
 {
- "versi": "2.1.0",
- "apk_min": 3,
+ "versi": "2.2.0",
+ "apk_min": 4,
  "apk": {
-  "kode": 3,
-  "nama": "2.1.0",
-  "berkas": "Akira-Impact-2.1.0.apk",
-  "ukuran": 71617827,
-  "sha256": "b145fb87049130fae7db4530e22c532fb2f6810a3388d02c19a034dc052c0344"
+  "kode": 4,
+  "nama": "2.2.0",
+  "berkas": "Akira-Impact-2.2.0.apk",
+  "ukuran": 71638666,
+  "sha256": "c63f0313d28138fd8b17c9e0a80782709180db6a6248de6692cfe6a470015f36"
  },
  "paket": [
   {
-   "id": "dunia",
-   "nama": "Dunia Aokitsuki",
+   "id": "dunia1",
+   "nama": "Dunia Aokitsuki 1",
    "ket": "Hutan, desa, bangunan, medan, dan tekstur dunia.",
-   "berkas": "dunia.pck",
+   "berkas": "dunia1.pck",
    "jenis": "pck",
    "wajib": true,
-   "ukuran": 91535896,
-   "sha256": "00ef3695274fa1ffc9db8bfeea0ee8ac942f0b92e9a2d22d323c2c0d84e96f60"
+   "ukuran": 88808520,
+   "sha256": "cbdacad494b7345347d01a8bedf266dd2098ee5a829a4950170d4811585ca5ea"
+  },
+  {
+   "id": "dunia2",
+   "nama": "Dunia Aokitsuki 2",
+   "ket": "Hutan, desa, bangunan, medan, dan tekstur dunia.",
+   "berkas": "dunia2.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "ukuran": 36841248,
+   "sha256": "5345048a1e39a1f2df96291a49849d45dd4cd0b7babdff402c3c811b647a5796"
   },
   {
    "id": "karakter1",
@@ -78,6 +88,94 @@
    "wajib": true,
    "ukuran": 78935432,
    "sha256": "55d9f6095fdffa43965de07c37ecfa5f4ef6aeb361546eb920cbcc6197d1f467"
+  },
+  {
+   "id": "tanah_0_aomine",
+   "nama": "Detail Pegunungan Aomine",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_0_aomine.pck",
+   "jenis": "pck",
+   "wajib": true,
+   "wilayah": 0,
+   "ukuran": 26566008,
+   "sha256": "52b893ce6ac82e09745795fa5c8de8e02543fb2ae0be5ba976c89e42808837c8"
+  },
+  {
+   "id": "tanah_1_shizumori",
+   "nama": "Detail Hutan Shizumori",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_1_shizumori.pck",
+   "jenis": "pck",
+   "wajib": false,
+   "wilayah": 1,
+   "ukuran": 43344456,
+   "sha256": "2e120966448e15feb57c2d59f6b20e090b81c5892310fedeec2dcf7b5c34a892"
+  },
+  {
+   "id": "tanah_2_furuishi",
+   "nama": "Detail Reruntuhan Furuishi",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_2_furuishi.pck",
+   "jenis": "pck",
+   "wajib": false,
+   "wilayah": 2,
+   "ukuran": 37751640,
+   "sha256": "e717e5f5361b80d5e8222be040504e041615629ebf7799038a1554565e3ed788"
+  },
+  {
+   "id": "tanah_3_kazahara",
+   "nama": "Detail Padang Kazahara",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_3_kazahara.pck",
+   "jenis": "pck",
+   "wajib": false,
+   "wilayah": 3,
+   "ukuran": 25167804,
+   "sha256": "90fd1a48944233ad040a89d8866808312c1f1fe1a6b38e4d56d967b167f06f80"
+  },
+  {
+   "id": "tanah_4_enkazan",
+   "nama": "Detail Gunung Api Enkazan",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_4_enkazan.pck",
+   "jenis": "pck",
+   "wajib": false,
+   "wilayah": 4,
+   "ukuran": 25167804,
+   "sha256": "9a6283950c880c409e8be254eae572d3207a6347026394fdbc0d010286271a78"
+  },
+  {
+   "id": "tanah_5_yukimine",
+   "nama": "Detail Puncak Yukimine",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_5_yukimine.pck",
+   "jenis": "pck",
+   "wajib": false,
+   "wilayah": 5,
+   "ukuran": 30760620,
+   "sha256": "b93fe46c6d2d9f60b288b77baeb3a2abe36efd768b2207f2e7fee2b316e77b84"
+  },
+  {
+   "id": "tanah_6_namihama",
+   "nama": "Detail Pesisir Namihama",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_6_namihama.pck",
+   "jenis": "pck",
+   "wajib": false,
+   "wilayah": 6,
+   "ukuran": 29362416,
+   "sha256": "a349abba5ac3e679d36e80a11a62d297e3249542156d5cecddf9619fcd9116dc"
+  },
+  {
+   "id": "tanah_7_raikoku",
+   "nama": "Detail Tanah Raikoku",
+   "ket": "Lukisan tanah 10 cm per piksel untuk wilayah ini. Diunduh sambil bermain.",
+   "berkas": "tanah_7_raikoku.pck",
+   "jenis": "pck",
+   "wajib": false,
+   "wilayah": 7,
+   "ukuran": 22371396,
+   "sha256": "fd4a55136868c5fcf1934ab89efa1347f083dd8c8de1cf43dc5f9e1c2f4f6105"
   },
   {
    "id": "suara_ja",
