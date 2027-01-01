@@ -2,11 +2,11 @@
  "versi": "2.1.0",
  "apk_min": 3,
  "apk": {
-  "kode": 3,
-  "nama": "2.1.0",
-  "berkas": "Akira-Impact-2.1.0.apk",
-  "ukuran": 71617827,
-  "sha256": "b145fb87049130fae7db4530e22c532fb2f6810a3388d02c19a034dc052c0344"
+  "kode": 4,
+  "nama": "2.2.0",
+  "berkas": "Akira-Impact-2.2.0.apk",
+  "ukuran": 71638666,
+  "sha256": "5f4c14fdafc919caf7fdfe5363caa159a42f4884e930bc9fbd0f733ebaec24dc"
  },
  "paket": [
   {
