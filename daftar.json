@@ -1,12 +1,12 @@
 {
- "versi": "2.3.0",
- "apk_min": 5,
+ "versi": "2.4.0",
+ "apk_min": 6,
  "apk": {
-  "kode": 5,
-  "nama": "2.3.0",
-  "berkas": "Akira-Impact-2.3.0.apk",
-  "ukuran": 72290218,
-  "sha256": "e5ce12c24d92bc468ecd0fbf241b3a06393e7dcf5cf799f139cd7efbbcff2317"
+  "kode": 6,
+  "nama": "2.4.0",
+  "berkas": "Akira-Impact-2.4.0.apk",
+  "ukuran": 72336905,
+  "sha256": "9f1d98597e2e0c930fd30b6639712b57ed2a7c7208be74808a5f95defb77b48e"
  },
  "paket": [
   {
@@ -16,8 +16,8 @@
    "berkas": "dunia1.pck",
    "jenis": "pck",
    "wajib": true,
-   "ukuran": 88808520,
-   "sha256": "f151d520d6bec055f4187135b0561f8837ba9532cacc1fff1ba814ef62ab80c2"
+   "ukuran": 98102488,
+   "sha256": "4b45ff818e5a618cd4e49db9e8a3b6dfdb6d3ea842efddb1e73a4de477cf7a34"
   },
   {
    "id": "dunia2",
@@ -26,8 +26,8 @@
    "berkas": "dunia2.pck",
    "jenis": "pck",
    "wajib": true,
-   "ukuran": 36841248,
-   "sha256": "5345048a1e39a1f2df96291a49849d45dd4cd0b7babdff402c3c811b647a5796"
+   "ukuran": 38655064,
+   "sha256": "8b39de103e6a66747433873c7a94e313187f3c7e4ff0485229b2a099ff5b1fc3"
   },
   {
    "id": "karakter1",
